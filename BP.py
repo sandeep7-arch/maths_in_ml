@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def back_propagation():
-
+def back_propagation(model):
+    
 
 
